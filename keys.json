@@ -1,0 +1,5186 @@
+[
+  {
+    "id": "2025-main-japanese",
+    "year": 2025,
+    "kind": "main",
+    "subject": "japanese",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005149.pdf&n=R7_%E3%80%90%E5%9B%BD%E8%AA%9E%E3%80%91%E6%9C%AC%E8%A9%A6%E9%A8%93%E3%81%AE%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          9
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          10
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          11
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          12
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 5,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 5,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          21
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          22
+        ],
+        "variants": [
+          [
+            5
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2026-main-japanese",
+    "year": 2026,
+    "kind": "main",
+    "subject": "japanese",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=2137&f=abm00006035.pdf&n=R8_%E3%80%90%E5%9B%BD%E8%AA%9E%E3%80%91%E7%99%BA%E8%A1%A8%E7%94%A8%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          9
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          10
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          11
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          12
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 5,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          20,
+          21
+        ],
+        "variants": [
+          [
+            1,
+            6
+          ]
+        ],
+        "points": 6,
+        "mode": "partial"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          22
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 5,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2025-sub-japanese",
+    "year": 2025,
+    "kind": "sub",
+    "subject": "japanese",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=741&f=abm00005223.pdf&n=R7%E8%BF%BD%E5%86%8D_%E3%80%90%E5%9B%BD%E8%AA%9E%E3%80%91%E7%99%BA%E8%A1%A8%E7%94%A8%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          9
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          10
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          11
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          12
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 5,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          21
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          22
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          23,
+          24
+        ],
+        "variants": [
+          [
+            2,
+            4
+          ]
+        ],
+        "points": 8,
+        "mode": "partial"
+      }
+    ]
+  },
+  {
+    "id": "2026-sub-japanese",
+    "year": 2026,
+    "kind": "sub",
+    "subject": "japanese",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=2138&f=abm00006068.pdf&n=R8_%E8%BF%BD%E3%83%BB%E5%86%8D%E8%A9%A6%E9%A8%93%E3%80%90%E5%9B%BD%E8%AA%9E%E3%80%91%E7%99%BA%E8%A1%A8%E7%94%A8%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          9
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          10
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          11
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          12
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 5,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          19,
+          20
+        ],
+        "variants": [
+          [
+            1,
+            3
+          ]
+        ],
+        "points": 10,
+        "mode": "partial"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          21,
+          22
+        ],
+        "variants": [
+          [
+            1,
+            4
+          ]
+        ],
+        "points": 8,
+        "mode": "partial"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          23
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          24
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          25
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2025-main-history",
+    "year": 2025,
+    "kind": "main",
+    "subject": "history",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005136.pdf&n=R7_%E3%80%90%E6%AD%B4%E5%8F%B2%E7%B7%8F%E5%90%88%EF%BC%8C%E6%97%A5%E6%9C%AC%E5%8F%B2%E6%8E%A2%E7%A9%B6%E3%80%91%E6%9C%AC%E8%A9%A6%E9%A8%93%E3%81%AE%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            5
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          9
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          10
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          11
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          12
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          21
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          22
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          23
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          24
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          25
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          26
+        ],
+        "variants": [
+          [
+            6
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          27
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          28
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          29
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          30
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          31
+        ],
+        "variants": [
+          [
+            6
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          32
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          33
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2025-sub-history",
+    "year": 2025,
+    "kind": "sub",
+    "subject": "history",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=741&f=abm00005219.pdf&n=R7%E8%BF%BD%E5%86%8D_%E3%80%90%E6%AD%B4%E5%8F%B2%E7%B7%8F%E5%90%88%EF%BC%8C%E6%97%A5%E6%9C%AC%E5%8F%B2%E6%8E%A2%E7%A9%B6%E3%80%91%E7%99%BA%E8%A1%A8%E7%94%A8%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          9
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          10
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          11
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          12
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          21
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          22
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          23
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          24
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          25
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          26
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          27
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          28
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          29
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          30
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          31
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          32
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          33
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2026-sub-history",
+    "year": 2026,
+    "kind": "sub",
+    "subject": "history",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=2138&f=abm00006069.pdf&n=R8_%E8%BF%BD%E3%83%BB%E5%86%8D%E8%A9%A6%E9%A8%93%E3%80%90%E6%AD%B4%E5%8F%B2%E7%B7%8F%E5%90%88%EF%BC%8C%E6%97%A5%E6%9C%AC%E5%8F%B2%E6%8E%A2%E7%A9%B6%E3%80%91%E7%99%BA%E8%A1%A8%E7%94%A8%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          9
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          10
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          11
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          12
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          21
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          22
+        ],
+        "variants": [
+          [
+            6
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          23
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          24
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          25
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          26
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          27
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          28
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          29
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          30
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          31
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          32
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          33
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2026-main-history",
+    "year": 2026,
+    "kind": "main",
+    "subject": "history",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=2137&f=abm00006032.pdf&n=R8_%E3%80%90%E6%AD%B4%E5%8F%B2%E7%B7%8F%E5%90%88%EF%BC%8C%E6%97%A5%E6%9C%AC%E5%8F%B2%E6%8E%A2%E7%A9%B6%E3%80%91%E7%99%BA%E8%A1%A8%E7%94%A8%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            5
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          9
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          10
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          11
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          12
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          16,
+          17
+        ],
+        "variants": [
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          21
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          22
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          23
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          24
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          25
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          26
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          27
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          28
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          29
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          30
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          31
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          32
+        ],
+        "variants": [
+          [
+            5
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          33
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          34
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2025-main-english",
+    "year": 2025,
+    "kind": "main",
+    "subject": "english",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005150.pdf&n=R7_%E3%80%90%E8%8B%B1%E8%AA%9E%EF%BC%88%E3%83%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%EF%BC%89%E3%80%91%E6%9C%AC%E8%A9%A6%E9%A8%93%E3%81%AE%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "variants": [
+          [
+            5,
+            4,
+            3,
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            6
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          21
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          22
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          23
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          24,
+          25,
+          26,
+          27
+        ],
+        "variants": [
+          [
+            5,
+            4,
+            2,
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          28
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          29
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          30,
+          31
+        ],
+        "variants": [
+          [
+            3,
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "unordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          32
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          33
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          34,
+          35
+        ],
+        "variants": [
+          [
+            1,
+            4
+          ]
+        ],
+        "points": 4,
+        "mode": "unordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          36
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          37
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          38
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          39
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          40,
+          41,
+          42
+        ],
+        "variants": [
+          [
+            3,
+            4,
+            2
+          ],
+          [
+            4,
+            3,
+            2
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          43
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          44
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2026-main-english",
+    "year": 2026,
+    "kind": "main",
+    "subject": "english",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=2137&f=abm00006039.pdf&n=R8_%E3%80%90%E8%8B%B1%E8%AA%9E%EF%BC%88%E3%83%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%EF%BC%89%E3%80%91%E7%99%BA%E8%A1%A8%E7%94%A8%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "variants": [
+          [
+            2,
+            3,
+            5,
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            5
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          21
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          22,
+          23
+        ],
+        "variants": [
+          [
+            3,
+            5
+          ]
+        ],
+        "points": 4,
+        "mode": "partial"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          24,
+          25
+        ],
+        "variants": [
+          [
+            1,
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "unordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          26,
+          27,
+          28,
+          29
+        ],
+        "variants": [
+          [
+            3,
+            4,
+            1,
+            5
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          30
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          31
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          32
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          33,
+          34
+        ],
+        "variants": [
+          [
+            1,
+            4
+          ]
+        ],
+        "points": 4,
+        "mode": "unordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          35
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          36
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          37
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          38
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          39
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          40,
+          41,
+          42
+        ],
+        "variants": [
+          [
+            3,
+            5,
+            1
+          ],
+          [
+            5,
+            3,
+            1
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          43
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          44
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2025-sub-english",
+    "year": 2025,
+    "kind": "sub",
+    "subject": "english",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=741&f=abm00005235.pdf&n=R7%E8%BF%BD%E5%86%8D_%20%E3%80%90%E8%8B%B1%E8%AA%9E%EF%BC%88%E3%83%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%EF%BC%89%E3%80%91%E7%99%BA%E8%A1%A8%E7%94%A8%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "variants": [
+          [
+            5,
+            3,
+            1,
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            5
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          21,
+          22
+        ],
+        "variants": [
+          [
+            1,
+            4
+          ]
+        ],
+        "points": 4,
+        "mode": "partial"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          23
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          24
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "variants": [
+          [
+            1,
+            4,
+            2,
+            5
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          29,
+          30
+        ],
+        "variants": [
+          [
+            5,
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          31
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          32
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          33
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          34
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          35
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          36,
+          37
+        ],
+        "variants": [
+          [
+            3,
+            4
+          ]
+        ],
+        "points": 4,
+        "mode": "unordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          38
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          39
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          40,
+          41,
+          42
+        ],
+        "variants": [
+          [
+            1,
+            4,
+            3
+          ],
+          [
+            4,
+            1,
+            3
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          43
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          44
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2026-sub-english",
+    "year": 2026,
+    "kind": "sub",
+    "subject": "english",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=2138&f=abm00006083.pdf&n=R8_%E8%BF%BD%E3%83%BB%E5%86%8D%E8%A9%A6%E9%A8%93%E3%80%90%E8%8B%B1%E8%AA%9E%EF%BC%88%E3%83%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%EF%BC%89%E3%80%91%E7%99%BA%E8%A1%A8%E7%94%A8%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          9
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "variants": [
+          [
+            1,
+            5,
+            4,
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          18,
+          19
+        ],
+        "variants": [
+          [
+            1,
+            5
+          ]
+        ],
+        "points": 4,
+        "mode": "partial"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          21
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          22
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          23
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          24
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "variants": [
+          [
+            5,
+            2,
+            1,
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          29,
+          30
+        ],
+        "variants": [
+          [
+            1,
+            5
+          ]
+        ],
+        "points": 3,
+        "mode": "unordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          31
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          32
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          33
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          34,
+          35
+        ],
+        "variants": [
+          [
+            3,
+            4
+          ]
+        ],
+        "points": 4,
+        "mode": "unordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          36
+        ],
+        "variants": [
+          [
+            6
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          37
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          38
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          39
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          40,
+          41,
+          42
+        ],
+        "variants": [
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            4,
+            1,
+            2
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          43
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          44
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      }
+    ]
+  }
+]

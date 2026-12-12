@@ -1,0 +1,5277 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#172a39">
+<title>共通テスト 学習管理</title>
+<style>
+:root{--ink:#192b38;--muted:#5e6b75;--line:#d4dce2;--bg:#f3f5f6;--white:#fff;--accent:#244a62;--warn:#8c472e;--ok:#35654d;--nav:#172a39}*{box-sizing:border-box;border-radius:0!important}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.65 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",Meiryo,sans-serif}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;border:1px solid var(--accent);background:white;padding:9px 14px;font-weight:600}button:hover{background:#e8eff3}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #769ab1;outline-offset:2px}button.primary{background:var(--accent);color:white}button.primary:hover{background:#173c52}button.danger{color:var(--warn);border-color:#c9a89b}button:disabled{opacity:.5;cursor:not-allowed}input,select,textarea{width:100%;border:1px solid #aebdc7;background:white;padding:9px 10px;min-width:0}textarea{resize:vertical;min-height:76px}label{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:5px}h1,h2,h3,p{margin:0}h1{font-size:26px;letter-spacing:.03em;line-height:1.4}h2{font-size:19px;line-height:1.5}h3{font-size:15px}p{margin:5px 0}small,.muted{color:var(--muted);font-size:12px}a{color:var(--accent)}.shell{min-height:100vh;display:grid;grid-template-columns:230px minmax(0,1fr)}aside{background:var(--nav);color:white;padding:24px 16px;position:sticky;top:0;height:100vh}.brand{padding:5px 10px 22px;border-bottom:1px solid #4a5c69}.brand span{font-size:10px;letter-spacing:.16em;color:#bbc8d1}.brand strong{display:block;font-size:18px;letter-spacing:.05em}nav{display:grid;gap:4px;margin-top:20px}nav button{background:transparent;border:1px solid transparent;color:#d8e2e9;text-align:left;font-weight:500;padding:11px 12px;display:flex;gap:10px}nav button:hover,nav button.active{background:#2a4355;color:white;border-color:#587184}nav button span{font:11px/1.9 monospace;color:#9aafb9}.sidefoot{position:absolute;bottom:24px;left:26px;right:20px;color:#b5c2cb;font-size:11px}main{max-width:none;width:100%;padding:26px 34px 55px;margin:auto;align-self:start}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:25px}.eyebrow{font-size:10px;letter-spacing:.13em;color:var(--muted);font-weight:700}.date{font-size:12px;color:var(--muted);white-space:nowrap}.section{margin:0 0 22px}.panel{background:white;border:1px solid var(--line);padding:18px;margin:0 0 15px}.panelhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:15px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.metric{border-top:3px solid var(--accent);background:white;border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px}.metric .big{font-size:30px;font-weight:700;line-height:1.2;letter-spacing:-.03em;font-variant-numeric:tabular-nums}.metric .big small{font-weight:500;font-size:12px;margin-left:5px}.metric label{margin:0 0 10px}.rule{border-top:1px solid var(--line);margin:12px 0}.bar{height:7px;background:#e1e7eb;margin:8px 0}.bar div{background:var(--accent);height:100%}.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.spread{justify-content:space-between}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.full{grid-column:1/-1}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}.empty{padding:20px 14px;border:1px dashed #b7c4cc;color:var(--muted);font-size:13px}.tag{display:inline-block;border:1px solid var(--line);padding:2px 7px;font-size:11px;white-space:nowrap;color:var(--muted)}.tag.warn{color:var(--warn);border-color:#d6b9ad;background:#fcf6f2}.tag.ok{color:var(--ok);border-color:#b2c9bd;background:#f1f7f3}.item{border-top:1px solid var(--line);padding:14px 0}.item:last-child{padding-bottom:0}.item:first-child{border-top:0}.titleline{font-weight:700;overflow-wrap:anywhere}.pre{white-space:pre-wrap;overflow-wrap:anywhere}.check{display:flex;align-items:flex-start;gap:9px;color:var(--ink);font-weight:400;margin:0;padding:8px 0;border-top:1px solid #e8edf0}.check input{width:17px;height:17px;margin:3px 0 0;accent-color:var(--accent)}.check.done span{text-decoration:line-through;color:var(--muted)}.timer{font:700 34px/1.2 ui-monospace,monospace;letter-spacing:.03em;margin:12px 0}.notice{border-left:3px solid var(--accent);background:#edf2f5;padding:10px 13px;font-size:12px;margin:10px 0}.notice.error{border-color:var(--warn);color:var(--warn)}#notice{display:none}#notice.show{display:block}.score{font-size:23px;font-weight:700}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-size:11px;white-space:nowrap}dialog{padding:0;border:1px solid #9babb6;width:min(720px,94vw);max-height:90vh;color:var(--ink);background:white}dialog::backdrop{background:#162b3a99}.dialogbody{padding:20px;overflow:auto}.photo{max-width:100%;max-height:400px;border:1px solid var(--line);object-fit:contain;margin-top:8px}.hidden{display:none!important}.tiny{font-size:11px}.subj{border-left:3px solid #44677b;padding-left:9px}.subj.history{border-color:#83704f}.subj.english{border-color:#526c5a}.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.filters>*{flex:1;min-width:135px}.footnote{font-size:11px;color:var(--muted);margin-top:12px}.sectiontitle{margin-bottom:12px}.nowrap{white-space:nowrap} @media(max-width:850px){.shell{display:block}aside{position:static;height:auto;padding:12px}.brand{padding:0 4px 8px;border:0}.brand strong{font-size:16px}.brand span{display:none}nav{display:flex;overflow-x:auto;margin-top:4px;gap:4px}nav button{white-space:nowrap;flex:none;font-size:12px;padding:8px}nav button span,.sidefoot{display:none}main{padding:20px 14px 40px}.grid{gap:7px}.metric{padding:10px}.metric .big{font-size:24px}h1{font-size:22px}.two{grid-template-columns:1fr}}@media(max-width:460px){.fields{grid-template-columns:1fr}.full{grid-column:auto}.top{align-items:flex-start;flex-direction:column;gap:3px}.panel{padding:13px}.metric .big{font-size:21px}.metric .big small{font-size:10px;display:block;margin-left:0}.metric label{font-size:11px}.grid{gap:5px}.panel .grid{grid-template-columns:1fr;gap:10px}.actions button{flex:1}.panelhead{align-items:flex-start}.date{font-size:11px}} 
+.examrow{padding:10px 0;border-bottom:1px solid var(--line)}.marks{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0}.marks label{width:78px}.examrow .fields{margin-top:8px}.shell{min-height:100dvh}nav{overflow:auto;max-height:calc(100vh - 170px)}@media(max-width:760px){nav{max-height:none}}
+</style>
+</head><body>
+<div class="shell"><aside><div class="brand"><span>EXAM STUDY LOG</span><strong>共通テスト 学習管理</strong></div><nav id="nav"></nav><div class="sidefoot">端末内保存 / オフライン対応<br>定期的にバックアップしてください。</div></aside>
+<main><header class="top"><div><div class="eyebrow" id="eyebrow">STUDY DASHBOARD</div><h1 id="heading">今日の学習</h1></div><div class="row"><div class="date" id="date"></div><button type="button" data-act="examFullscreen">全画面</button></div></header><div id="notice" class="notice" role="status"></div><div id="view"></div></main></div>
+<dialog id="modal"><div class="dialogbody" id="modalbody"></div></dialog>
+<script>
+'use strict';
+const SUBJECTS=[{id:'japanese',name:'現代文',max:110,weight:.25,topics:['評論','小説','実用的文章','漢字・語彙','その他'],causes:['根拠の見落とし','選択肢の言い換え','因果・対比','心情・表現','時間不足','語彙不足','ケアレスミス','その他']},{id:'history',name:'歴史総合・日本史探究',max:100,weight:.375,topics:['歴史総合','原始・古代','中世','近世','近現代','テーマ史','文化史','史料・資料','その他'],causes:['知識不足','年代・順序','因果関係','正誤判定','史料・資料読解','時間不足','ケアレスミス','その他']},{id:'english',name:'英語リーディング',max:100,weight:.375,topics:['第1問','第2問','第3問','第4問','第5問','第6問','第7問','第8問','単語・熟語','英文解釈','その他'],causes:['単語・熟語不足','文法・構文','言い換え','情報照合','内容理解','時間不足','ケアレスミス','その他']}];
+const GRADES={new:'未演習',wrong:'不正解',guess:'正解・根拠不明',slow:'正解・時間超過',good:'正解・説明できる'};
+const NAV=[['today','今日の学習','STUDY DASHBOARD'],['books','教材管理','MATERIALS'],['questions','問題・復習','QUESTION BANK'],['exams','過去問・採点','EXAM ANALYSIS'],['stats','学習記録','PERFORMANCE'],['settings','設定・保存','SETTINGS']];
+const $=id=>document.getElementById(id);const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,10);const subj=id=>SUBJECTS.find(s=>s.id===id)||SUBJECTS[0];const clamp=(n,a,b)=>Math.min(b,Math.max(a,n));const num=(v,f=0)=>Number.isFinite(Number(v))?Number(v):f;
+const today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());const addDay=(d,n)=>{let x=new Date(d+'T00:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};const days=(a,b)=>Math.round((Date.parse(b+'T00:00:00Z')-Date.parse(a+'T00:00:00Z'))/86400000);const validDate=d=>typeof d==='string'&&/^\d{4}-\d\d-\d\d$/.test(d)&&Number.isFinite(Date.parse(d+'T00:00:00Z'));const fmt=m=>`${Math.floor(m/60)?Math.floor(m/60)+'時間':''}${m%60||!m?m%60+'分':''}`;
+const KEY='kyotsu-study-v1';function fresh(){return {version:1,books:[],questions:[],logs:[],scores:[],checks:{},settings:{minutes:360,exam:'2027-01-16',goals:defaults()},timer:null,examRuns:[],customKeys:[]}};
+let state=fresh(),page='today',filter={subject:'all',status:'due',search:''},storageOK=true;try{let raw=localStorage.getItem(KEY);if(raw)state=validate(JSON.parse(raw))}catch(e){storageOK=false;console.warn(e)}
+function validate(x){if(!x||x.version!==1||!['books','questions','logs','scores'].every(k=>Array.isArray(x[k])))throw Error('対応していない保存形式です');let s=fresh();let idok=v=>typeof v==='string'&&/^[a-zA-Z0-9_-]{1,100}$/.test(v);let sid=v=>SUBJECTS.some(z=>z.id===v);let txt=(v,n=20000)=>typeof v==='string'?v.slice(0,n):'';let bookIds=new Set(),qIds=new Set();s.books=x.books.filter(b=>b&&idok(b.id)&&sid(b.subject)&&!bookIds.has(b.id)&&bookIds.add(b.id)).map(b=>({id:b.id,subject:b.subject,name:txt(b.name,300),range:txt(b.range,300),note:txt(b.note,5000)}));s.questions=x.questions.filter(q=>q&&idok(q.id)&&sid(q.subject)&&!qIds.has(q.id)&&qIds.add(q.id)).map(q=>({id:q.id,subject:q.subject,book:bookIds.has(q.book)?q.book:'',ref:txt(q.ref,300),topic:txt(q.topic,100),unit:q.unit===true,minutes:clamp(Math.round(num(q.minutes,0)),0,240),text:txt(q.text),answer:txt(q.answer,5000),correct:txt(q.correct,5000),cause:txt(q.cause,100),note:txt(q.note),grade:GRADES[q.grade]?q.grade:'new',due:validDate(q.due)?q.due:today(),streak:clamp(Math.floor(num(q.streak)),0,100),reviews:Array.isArray(q.reviews)?q.reviews.filter(r=>r&&validDate(r.date)&&GRADES[r.grade]).map(r=>({date:r.date,grade:r.grade,cause:txt(r.cause,100)})):[],image:typeof q.image==='string'&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(q.image)?q.image:''}));s.logs=x.logs.filter(l=>l&&idok(l.id)&&sid(l.subject)&&validDate(l.date)&&num(l.minutes)>0).map(l=>({id:l.id,subject:l.subject,date:l.date,minutes:clamp(Math.round(num(l.minutes)),1,1440),note:txt(l.note,3000)}));s.scores=x.scores.filter(l=>l&&idok(l.id)&&sid(l.subject)&&validDate(l.date)&&num(l.score,-1)>=0&&num(l.max)>0&&num(l.score)<=num(l.max)).map(l=>({id:l.id,subject:l.subject,date:l.date,score:num(l.score),max:num(l.max),topic:subj(l.subject).topics.includes(l.topic)?l.topic:'',name:txt(l.name,300)}));s.checks=x.checks&&typeof x.checks==='object'&&!Array.isArray(x.checks)?Object.fromEntries(Object.entries(x.checks).filter(([k,v])=>/^[a-zA-Z0-9:_-]+$/.test(k)&&v===true)):{};s.settings={minutes:clamp(Math.round(num(x.settings?.minutes,360)),15,960),exam:validDate(x.settings?.exam)?x.settings.exam:'2027-01-16'};if(x.timer&&sid(x.timer.subject)&&Number.isFinite(x.timer.start)&&x.timer.start>0&&x.timer.start<=Date.now())s.timer={subject:x.timer.subject,start:x.timer.start};return validExtras(s,x)}
+function notify(msg,error=false){let n=$('notice');n.textContent=msg;n.className='notice show'+(error?' error':'')}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));storageOK=true;return true}catch(e){storageOK=false;notify('端末への保存に失敗しました。画像を減らすか、設定からバックアップを保存してください。',true);return false}}
+function change(msg){let ok=save();render();if(ok&&msg)notify(msg);else if(!ok)notify('変更は画面に反映されていますが、端末には保存できませんでした。バックアップを保存してください。',true)}
+function bookName(q){return state.books.find(b=>b.id===q.book)?.name||'教材未指定'}function dueQ(sid){return state.questions.filter(q=>(!sid||q.subject===sid)&&q.due<=today()).sort((a,b)=>a.due.localeCompare(b.due)||({wrong:0,guess:1,slow:2,new:3,good:4}[a.grade]-{wrong:0,guess:1,slow:2,new:3,good:4}[b.grade]))}function sumLog(d,sid){return state.logs.filter(l=>l.date===d&&(!sid||l.subject===sid)).reduce((s,l)=>s+l.minutes,0)}
+function latestScore(sid){return state.scores.filter(s=>s.subject===sid&&!s.topic).sort((a,b)=>b.date.localeCompare(a.date)||state.scores.indexOf(b)-state.scores.indexOf(a))[0]}
+function topicData(sid,topic){let qs=state.questions.filter(q=>q.subject===sid&&(!topic||q.topic===topic)),attempted=qs.filter(q=>q.grade!=='new'),items=attempted.filter(q=>!q.unit),first=items.filter(q=>q.reviews.length),latestManual=topic?state.scores.filter(x=>x.subject===sid&&x.topic===topic).sort((a,b)=>b.date.localeCompare(a.date)||state.scores.indexOf(b)-state.scores.indexOf(a))[0]:null;let recent=topic?state.scores.filter(x=>x.subject===sid&&x.topic===topic).sort((a,b)=>b.date.localeCompare(a.date)||state.scores.indexOf(b)-state.scores.indexOf(a)).slice(0,3):[];let recentRate=recent.length?recent.reduce((n,x,i)=>n+(3-i)*x.score/x.max,0)/recent.reduce((n,x,i)=>n+3-i,0):null;return {recentRate,n:items.length,correct:items.filter(q=>q.grade!=='wrong').length,firstN:first.length,firstCorrect:first.filter(q=>q.reviews[0].grade!=='wrong').length,underN:attempted.length,good:attempted.filter(q=>q.grade==='good').length,units:attempted.filter(q=>q.unit).length,manual:latestManual,due:qs.filter(q=>q.due<=today()).length}}
+function weakness(t){let a=t.recentRate!==null&&t.recentRate!==undefined?t.recentRate:t.n?(t.correct+2)/(t.n+3):null,u=t.underN?(t.good+2)/(t.underN+3):null;return (a===null?.25:1-a)*.6+(u===null?.25:1-u)*.4}
+function estimate(q){return q.minutes||({japanese:8,history:5,english:q.topic==='単語・熟語'?15:8}[q.subject])}
+function priority(q){let t=topicData(q.subject,q.topic),late=Math.max(0,days(q.due,today())),grade={wrong:60,guess:52,slow:39,new:24,good:18}[q.grade];let related=state.questions.filter(x=>x.subject===q.subject&&x.grade!=='good'&&x.grade!=='new'&&x.cause),count=related.filter(x=>q.subject==='english'?(x.cause==='単語・熟語不足'&&q.topic==='単語・熟語'||x.cause==='文法・構文'&&q.topic==='英文解釈'):q.subject==='history'?(x.cause==='史料・資料読解'&&q.topic==='史料・資料'):x.cause==='語彙不足'&&q.topic==='漢字・語彙').length;return grade+Math.min(20,late*2)+weakness(t)*35+Math.min(25,count*5)}
+function choose(sid,budget){let qs=dueQ(sid).map(q=>({q,m:estimate(q),p:priority(q)})).sort((a,b)=>b.p-a.p||a.q.due.localeCompare(b.q.due)||a.q.ref.localeCompare(b.q.ref,'ja',{numeric:true})),chosen=[];let left=Math.max(0,budget);for(let x of qs){if(x.m<=left){chosen.push(x);left-=x.m}}return {chosen,left,remaining:qs.length-chosen.length}}
+const pct=(n,d)=>d?Math.round(n/d*100)+'%':'未記録';
+function allocation(){let ws=SUBJECTS.map(s=>{let q=dueQ(s.id).length,l=latestScore(s.id),rr=state.scores.filter(x=>x.subject===s.id&&!x.topic).sort((a,b)=>b.date.localeCompare(a.date)||state.scores.indexOf(b)-state.scores.indexOf(a)).slice(0,3),rate=rr.length?rr.reduce((n,x,i)=>n+(3-i)*x.score/x.max,0)/rr.reduce((n,x,i)=>n+3-i,0):null,weak=rate!==null?Math.max(0,(state.settings.goals?.[s.id]??defaults()[s.id])/s.max-rate):0;let t=topicData(s.id),topics=s.topics.map(x=>topicData(s.id,x)).filter(x=>x.underN||x.manual),gap=topics.length?Math.max(...topics.map(weakness)):0;return s.weight+Math.min(q,10)*.012+weak*.3+gap*.25+(t.underN?weakness(t)*.15:0)});let sum=ws.reduce((a,b)=>a+b,0),t=state.settings.minutes;let a=ws.map(w=>Math.floor(t*w/sum));let rem=t-a.reduce((x,y)=>x+y,0);for(let i=0;i<rem;i++)a[i%3]++;return a}
+function tasks(s,minutes){let d=dueQ(s.id),latest=latestScore(s.id);let causes=state.questions.filter(q=>q.subject===s.id&&q.grade!=='good'&&q.grade!=='new'&&q.cause);let count={};causes.forEach(q=>count[q.cause]=(count[q.cause]||0)+1);let weak=Object.keys(count).sort((a,b)=>count[b]-count[a])[0];let base={japanese:[['評論・小説・実用文のうち1題を時間内に解く','本文の根拠と全選択肢を確認','漢字・語彙を確認'],[.45,.40,.15]],history:[['教科書で通史・因果関係を確認','正誤・史料問題を演習し、誤文を訂正','歴史総合：日本と世界の出来事を関連づける'],[.4,.4,.2]],english:[['単語・熟語の即答練習','共テ長文を時間内に解く','根拠・構文・言い換えを確認し音読'],[.25,.4,.35]]}[s.id];let texts=[...base[0]],weights=[...base[1]];if(d.length){texts.unshift(`期限到来の問題 ${d.length}件を解き直す（時間内で優先順）`);weights=weights.map(x=>x*.65);weights.unshift(.35)}if(weak){let pos=d.length?2:1;texts[pos]+=`／重点：${weak}`}let values=weights.map(w=>Math.floor(w*minutes));let remainder=minutes-values.reduce((a,b)=>a+b,0);for(let i=0;i<remainder;i++)values[i%values.length]++;return texts.map((text,i)=>({text,minutes:values[i],key:`${today()}:${s.id}:${d.length&&i===0?'review':i-(d.length?1:0)}`}))}
+function opts(items,selected){return items.map(([v,t])=>`<option value="${esc(v)}" ${v===selected?'selected':''}>${esc(t)}</option>`).join('')}function subjects(selected){return opts(SUBJECTS.map(s=>[s.id,s.name]),selected)}function field(title,html,full=false){return `<div class="${full?'full':''}"><label>${title}</label>${html}</div>`}function input(name,value='',extra=''){return `<input name="${name}" value="${esc(value)}" ${extra}>`}function area(name,value='',extra=''){return `<textarea name="${name}" ${extra}>${esc(value)}</textarea>`}function sel(name,html,extra=''){return `<select name="${name}" ${extra}>${html}</select>`}function empty(t){return `<div class="empty">${esc(t)}</div>`}function tag(text,kind=''){return `<span class="tag ${kind}">${esc(text)}</span>`}function button(text,action,id='',cls=''){return `<button type="button" class="${cls}" data-act="${action}" data-id="${esc(id)}">${text}</button>`}
+function render(){const n=NAV.find(a=>a[0]===page);$('heading').textContent=n[1];$('eyebrow').textContent=n[2];$('date').textContent=today().replaceAll('-',' / ')+' JST';$('nav').innerHTML=NAV.map(([id,label],i)=>`<button data-act="nav" data-id="${id}" class="${page===id?'active':''}"><span>0${i+1}</span>${label}</button>`).join('');$('view').innerHTML=({today:renderToday,books:renderBooks,questions:renderQuestions,stats:renderStats,settings:renderSettings,exams:renderExams}[page])();tick()}
+function qrow(q,compact=false){let due=q.due<=today();return `<div class="item"><div class="row spread"><div class="row">${tag(subj(q.subject).name)}${q.unit?tag('まとめ範囲'):''}${tag(GRADES[q.grade],q.grade==='good'?'ok':q.grade==='wrong'?'warn':'')}${tag(due?'復習対象':q.due,due?'warn':'')}</div><small>${esc(q.topic)}</small></div><div class="titleline" style="margin-top:7px">${esc(bookName(q))}　${esc(q.ref)}</div>${q.cause?`<small>原因：${esc(q.cause)}</small>`:''}${!compact&&q.note?`<p class="pre muted">${esc(q.note.slice(0,160))}${q.note.length>160?'…':''}</p>`:''}<div class="actions">${button('解き直す','review',q.id,'primary')}${button('一緒に復習する','consult',q.id)}${compact?'':button('編集','editq',q.id)+button('削除','delq',q.id,'danger')}</div></div>`}
+function targetedPlan(alloc){let todayDone=sumLog(today()),remaining=Math.max(0,state.settings.minutes-todayDone),needs=SUBJECTS.map((s,i)=>Math.max(0,alloc[i]-sumLog(today(),s.id))),sum=needs.reduce((a,b)=>a+b,0),budgets=needs.map(n=>sum?Math.floor(remaining*n/sum):0);let extra=sum?remaining-budgets.reduce((a,b)=>a+b,0):0;for(let i=0;extra>0;i=(i+1)%3){if(needs[i]){budgets[i]++;extra--}}return `<div class="panel"><div class="panelhead"><h2>今日取り組む教材・範囲</h2>${button('学習計画を相談する','planconsult')}</div><p class="muted">残り時間 ${remaining}分を上限に、不正解・根拠不明・期限超過・苦手分野を優先。表示時間は目安です。登録していないページは推測しません。</p>${SUBJECTS.map((s,i)=>{let plan=choose(s.id,budgets[i]),topics=s.topics.map(topic=>({topic,...topicData(s.id,topic)})).filter(t=>t.underN||t.manual).sort((a,b)=>weakness(b)-weakness(a)),weak=topics[0];return `<div class="item"><div class="row spread"><h3 class="subj ${s.id}">${s.name}</h3><strong>${budgets[i]}分</strong></div>${weak?`<p class="muted">重点分野：${esc(weak.topic)} ／ 正答率 ${weak.manual?pct(weak.manual.score,weak.manual.max):pct(weak.correct,weak.n)} ／ 説明できる割合 ${pct(weak.good,weak.underN)}</p>`:'<p class="muted">分析用の記録がまだありません。</p>'}${plan.chosen.length?plan.chosen.map(({q,m})=>`<div class="item"><div class="row spread"><div><div class="titleline">${esc(bookName(q))}　${esc(q.ref)}</div><small>${esc(q.topic)} ／ ${esc(GRADES[q.grade])} ／ ${q.due<today()?'期限超過':q.grade==='new'?'新規演習':'復習日到来'}</small></div><strong>${m}分</strong></div><div class="actions">${button('取り組む','review',q.id,'primary')}${button('一緒に復習する','consult',q.id)}</div></div>`).join(''):empty(budgets[i]?'残り時間に収まる登録範囲がありません。教材管理から範囲を追加できます。':'今日の配分時間を消化済みです。')}${plan.remaining?`<p class="muted">予算外の候補：${plan.remaining}件（次の計画で再評価）</p>`:''}${plan.left?`<p class="notice">残り ${plan.left}分：${esc(weak?weak.topic+'の基礎確認・誤答分析':s.id==='english'?'単語・熟語と短文読解':s.id==='history'?'通史と正誤判定':'本文の根拠と選択肢の分析')}。教材・範囲未指定。</p>`:''}</div>`}).join('')}<div class="actions">${button('教材・範囲を登録','nav','books','primary')}</div></div>`}
+function topicPanel(){return `<div class="panel"><h2 class="sectiontitle">分野別の正答率・理解度</h2><p class="muted">正答率は個別問題の最新判定と初回判定を別集計。まとめ範囲は正答率の分母にせず、理解度に含めます。分野別得点は最新値を表示し、優先度計算には直近3回を新しい順に3:2:1で使用します。</p>${SUBJECTS.map(s=>`<div class="item"><h3 class="subj ${s.id}">${s.name}</h3><div class="tablewrap"><table><thead><tr><th>分野</th><th>初回正答率</th><th>最新正答率</th><th>説明できる</th><th>分野別得点</th><th>期限到来</th></tr></thead><tbody>${s.topics.map(topic=>{let t=topicData(s.id,topic);return `<tr><td>${esc(topic)}</td><td>${pct(t.firstCorrect,t.firstN)}${t.firstN?' ('+t.firstCorrect+'/'+t.firstN+')':''}</td><td>${pct(t.correct,t.n)}${t.n?' ('+t.correct+'/'+t.n+')':''}</td><td>${pct(t.good,t.underN)}${t.underN?' ('+t.good+'/'+t.underN+')':''}</td><td>${t.manual?t.manual.score+'/'+t.manual.max+' ('+pct(t.manual.score,t.manual.max)+')':'未記録'}</td><td>${t.due}</td></tr>`}).join('')}</tbody></table></div></div>`).join('')}<div class="actions">${button('分野別得点を記録','score','','primary')}</div><p class="footnote">誤答だけでなく正解した問題も登録すると分析の偏りを減らせます。件数が少ないときは暫定値です。</p></div>`}
+function renderToday(){let d=today(),remain=days(d,state.settings.exam),done=sumLog(d),due=dueQ(),alloc=allocation();return `<div class="grid section"><div class="metric"><label>共通テストまで</label><div class="big">${remain>=0?remain:'—'}<small>${remain>=0?'日':'設定日経過'}</small></div><small>${esc(state.settings.exam)}</small></div><div class="metric"><label>今日の学習</label><div class="big">${done}<small>/ ${state.settings.minutes} 分</small></div><div class="bar"><div style="width:${clamp(done/state.settings.minutes*100,0,100)}%"></div></div></div><div class="metric"><label>復習対象</label><div class="big">${due.length}<small>問</small></div><small>未演習・期限到来</small></div></div><div class="panel"><div class="panelhead"><h2>今日の学習計画</h2>${button('時間を変更','nav','settings')}</div><p class="muted">復習待ち・直近3回の得点（新しい成績を重視）・目標点・分野別正答率と理解度から学習時間を自動配分します。下の教材別計画はこの時間内の具体案です。</p><div class="grid" style="margin-top:12px">${SUBJECTS.map((s,i)=>`<div style="border:1px solid var(--line);padding:12px;min-width:0"><div class="subj ${s.id}"><h3>${s.name}</h3><div class="score">${fmt(alloc[i])}</div><small>実績 ${fmt(sumLog(d,s.id))}</small></div><div class="bar"><div style="width:${clamp(sumLog(d,s.id)/Math.max(1,alloc[i])*100,0,100)}%"></div></div>${tasks(s,alloc[i]).map(t=>`<label class="check ${state.checks[t.key]?'done':''}"><input type="checkbox" data-check="${esc(t.key)}" ${state.checks[t.key]?'checked':''}><span>${esc(t.text)}<br><small>${t.minutes}分</small></span></label>`).join('')}</div>`).join('')}</div></div>${examOverview()}${targetedPlan(alloc)}<div class="two"><div class="panel"><div class="panelhead"><h2>学習タイマー</h2></div><label>学習する科目</label>${sel('timerSubject',subjects(state.timer?.subject||'japanese'),`id="timerSubject" ${state.timer?'disabled':''}`)}<div class="timer" id="clock">00:00:00</div><div class="actions">${state.timer?button('終了・記録','stop','','primary')+button('取り消す','cancelTimer','','danger'):button('学習開始','start','','primary')}${button('時間を手入力','log')}</div><p class="footnote">終了時に学習時間を記録します。チェック欄とは別に記録されます。</p></div><div class="panel"><div class="panelhead"><h2>今日の復習</h2>${button('全て表示','due')}</div>${due.length?due.slice(0,4).map(q=>qrow(q,true)).join(''):empty('復習対象はありません。教材や問題を登録すると、ここに表示されます。')}<div class="actions">${button('問題を登録','newq','','primary')}</div></div></div>`}
+function renderBooks(){return `<div class="panel"><div class="panelhead"><h2>登録教材 (${state.books.length})</h2>${button('教材を追加','newbook','','primary')}</div><p class="muted">問題集・学校教材・過去問を登録し、ページや大問番号で問題を管理します。</p>${state.books.length?SUBJECTS.map(s=>{let bs=state.books.filter(b=>b.subject===s.id);return bs.length?`<div class="rule"></div><h3 class="subj ${s.id}">${s.name}</h3>${bs.map(b=>{let qs=state.questions.filter(q=>q.book===b.id),good=qs.filter(q=>q.grade==='good').length;return `<div class="item"><div class="row spread"><div><div class="titleline">${esc(b.name)}</div><small>${esc(b.range||'範囲未設定')} / 登録 ${qs.length}問 / 説明できる ${good}問</small></div></div><div class="bar"><div style="width:${qs.length?good/qs.length*100:0}%"></div></div>${b.note?`<p class="muted pre">${esc(b.note)}</p>`:''}<div class="actions">${button('問題を追加','newqbook',b.id,'primary')}${button('範囲をまとめて追加','bulk',b.id)}${button('編集','editbook',b.id)}${button('削除','delbook',b.id,'danger')}</div></div>`}).join('')}`:''}).join(''):empty('教材がまだ登録されていません。まず持っている問題集や過去問を追加してください。')}</div>`}
+function renderQuestions(){let qs=state.questions.filter(q=>(filter.subject==='all'||q.subject===filter.subject)&&(filter.status==='all'||(filter.status==='due'?q.due<=today():q.grade===filter.status))&&(!filter.search||[bookName(q),q.ref,q.text,q.topic,q.cause,q.note].join(' ').toLowerCase().includes(filter.search.toLowerCase()))).sort((a,b)=>a.due.localeCompare(b.due));return `<div class="panel"><div class="panelhead"><h2>問題一覧 (${qs.length} / ${state.questions.length})</h2>${button('問題を追加','newq','','primary')}</div><div class="filters">${sel('filterSubject',opts([['all','全科目'],...SUBJECTS.map(s=>[s.id,s.name])],filter.subject),'id="filterSubject" aria-label="科目"')}${sel('filterStatus',opts([['all','すべて'],['due','復習対象'],...Object.entries(GRADES)],filter.status),'id="filterStatus" aria-label="状態"')}${input('filterSearch',filter.search,'id="filterSearch" placeholder="教材・問題番号・原因で検索" aria-label="検索"')}</div><div id="qresults">${qs.length?qs.map(q=>qrow(q)).join(''):empty('該当する問題がありません。問題を登録するか、絞り込みを変更してください。')}</div></div>`}
+function renderStats(){let d=today(),start=addDay(d,-6),all=state.logs.filter(l=>l.date>=start&&l.date<=d),total=all.reduce((s,l)=>s+l.minutes,0);return `<div class="grid section"><div class="metric"><label>直近7日間の学習</label><div class="big">${total}<small>分</small></div></div><div class="metric"><label>登録問題</label><div class="big">${state.questions.length}<small>問</small></div></div><div class="metric"><label>復習実施回数</label><div class="big">${state.questions.reduce((s,q)=>s+q.reviews.length,0)}<small>回</small></div></div></div><div class="panel"><div class="panelhead"><h2>科目別の状況</h2>${button('得点を記録','score','','primary')}</div>${SUBJECTS.map(s=>{let q=state.questions.filter(q=>q.subject===s.id),n=q.filter(x=>x.grade==='good').length,score=latestScore(s.id),causes={};q.filter(x=>x.grade!=='good'&&x.grade!=='new'&&x.cause).forEach(x=>causes[x.cause]=(causes[x.cause]||0)+1);return `<div class="item"><div class="row spread"><h3>${s.name}</h3><div class="score">${score?`${score.score} / ${score.max}`:'—'}</div></div><small>7日間 ${fmt(all.filter(l=>l.subject===s.id).reduce((a,l)=>a+l.minutes,0))} ／ 問題 ${q.length} ／ 説明できる ${n} ／ 復習待ち ${dueQ(s.id).length}</small><div class="bar"><div style="width:${score?score.score/score.max*100:0}%"></div></div><p class="muted">最新の得点：${score?esc(score.name||score.date):'未記録'}<br>苦手原因：${Object.entries(causes).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([k,v])=>`${esc(k)}（${v}問）`).join('、')||'未記録'}</p></div>`}).join('')}</div>${topicPanel()}<div class="two"><div class="panel"><div class="panelhead"><h2>過去7日間</h2>${button('時間を記録','log')}</div>${Array.from({length:7},(_,i)=>addDay(d,i-6)).map(day=>{let m=sumLog(day);return `<div class="item"><div class="row spread"><small>${day}</small><strong>${m}分</strong></div><div class="bar"><div style="width:${clamp(m/state.settings.minutes*100,0,100)}%"></div></div></div>`}).join('')}</div><div class="panel"><div class="panelhead"><h2>得点履歴</h2></div>${state.scores.length?`<div class="tablewrap"><table><thead><tr><th>日付・教材</th><th>得点</th><th></th></tr></thead><tbody>${[...state.scores].reverse().map(s=>`<tr><td>${esc(s.date)}<br>${esc(subj(s.subject).name)}<br><small>${esc(s.name)}${s.topic?' ／ '+esc(s.topic):''}</small></td><td class="nowrap">${s.score}/${s.max}</td><td>${button('削除','delscore',s.id,'danger')}</td></tr>`).join('')}</tbody></table></div>`:empty('得点を記録すると時間配分に反映されます。')}</div></div><div class="panel"><h2 class="sectiontitle">学習時間の履歴</h2>${state.logs.length?`<div class="tablewrap"><table><thead><tr><th>日付</th><th>科目</th><th>時間</th><th>内容</th><th></th></tr></thead><tbody>${[...state.logs].reverse().map(l=>`<tr><td>${esc(l.date)}</td><td>${esc(subj(l.subject).name)}</td><td>${l.minutes}分</td><td class="pre">${esc(l.note)}</td><td>${button('削除','dellog',l.id,'danger')}</td></tr>`).join('')}</tbody></table></div>`:empty('学習時間はまだ記録されていません。')}</div>`}
+function renderSettings(){return `<div class="panel"><h2 class="sectiontitle">学習条件</h2><form id="settingsForm"><div class="fields">${field('1日の3科目合計学習時間（分）',input('minutes',state.settings.minutes,'type="number" min="15" max="960" required'))}${field('試験日',input('exam',state.settings.exam,'type="date" required'))}${SUBJECTS.map(s=>field(s.name+'の目標点（'+s.max+'点満点）',input('goal_'+s.id,state.settings.goals?.[s.id]??defaults()[s.id],`type="number" min="0" max="${s.max}" required`))).join('')}</div><div class="actions"><button class="primary" type="submit">設定を保存</button></div></form><p class="footnote">初期値：360分、2027年1月16日。科目別の時間は復習状況・得点に応じて自動調整されます。</p></div><div class="panel"><h2 class="sectiontitle">データ管理</h2><p>学習記録はこのブラウザ内に保存します。端末やブラウザを変える場合は、バックアップを使って移行してください。</p><p class="muted">保存状態：${storageOK?'利用可能':'保存不可または未確認（バックアップ推奨）'}</p><div class="actions">${button('全データを書き出す','export','','primary')}${button('バックアップを読み込む','import')}${button('全データを消去','reset','','danger')}</div><input type="file" id="importfile" accept=".json,application/json" class="hidden"><p class="footnote">バックアップには登録画像・解答・復習履歴も含まれます。機密情報の記録にはご注意ください。</p></div><div class="panel"><h2 class="sectiontitle">ChatGPTと一緒に復習する</h2><p>問題一覧の「一緒に復習する」から、問題・自分の解答・苦手原因・メモを含む相談文を作成します。コピーしてChatGPTに貼り付けてください。画像が必要な場合は元の写真も添付してください。</p><p class="notice">このアプリはAI APIに直接接続していません。過去問は登録済み正答で自動採点し、復習日の設定は入力した結果に基づき、学習計画は分野別の正答率・理解度・復習期限から規則によって自動作成します。ChatGPTからの解説は自分でメモ欄に保存できます。</p>${button('学習計画を相談する','planconsult','','primary')}</div>`}
+function modal(title,body){$('modalbody').innerHTML=`<div class="panelhead"><h2>${esc(title)}</h2>${button('閉じる','close')}</div>${body}`;if(!$('modal').open)$('modal').showModal();$('modalbody').scrollTop=0}function close(){if($('modal').open)$('modal').close()}
+function bookForm(b){modal(b?'教材を編集':'教材を追加',`<form id="bookForm" data-id="${esc(b?.id||'')}"><div class="fields">${field('科目',sel('subject',subjects(b?.subject||'japanese')))}${field('教材名',input('name',b?.name,'required maxlength="300" placeholder="例：2026年度 共通テスト本試験"'))}${field('範囲・目標',input('range',b?.range,'maxlength="300" placeholder="例：第1〜8問、全範囲"'),true)}${field('メモ',area('note',b?.note,'maxlength="5000"'),true)}</div><div class="actions"><button type="submit" class="primary">保存</button></div></form>`)}
+function bulkForm(b){modal('教材の範囲をまとめて追加',`<p class="muted">${esc(b.name)} ／ 1行につき1件。単語帳なら「No.1〜100」、過去問なら「第7問 問1」など。分野が異なる場合は分けて登録してください。</p><form id="bulkForm" data-id="${esc(b.id)}"><div class="fields">${field('分野',sel('topic',opts(subj(b.subject).topics.map(x=>[x,x]),subj(b.subject).topics[0])))}${field('1件の予定時間（分）',input('minutes',15,'type="number" min="1" max="240" required'))}${field('登録形式',sel('kind',opts([['unit','まとめ範囲（単語・章・大問）'],['question','個別問題（正答率集計対象）']],'unit')),true)}${field('範囲・問題番号（改行区切り）',area('refs','','required maxlength="20000" placeholder="No.1〜100&#10;No.101〜200&#10;No.201〜300"'),true)}</div><div class="actions"><button class="primary" type="submit">まとめて登録</button></div></form>`)}
+function qForm(q,b){let s=subj(q?.subject||b?.subject||'japanese');modal(q?'問題を編集':'問題を登録',`<form id="qForm" data-id="${esc(q?.id||'')}"><div class="fields">${field('科目',sel('subject',subjects(s.id),'id="qSubject"'))}${field('教材',sel('book',opts([['','教材未指定'],...state.books.filter(x=>x.subject===s.id).map(x=>[x.id,x.name])],q?.book||b?.id||''),'id="qBook"'))}${field('ページ・年度・問題番号',input('ref',q?.ref,'required maxlength="300" placeholder="例：p.35 第2問 問3"'))}${field('分野・大問',sel('topic',opts(s.topics.map(x=>[x,x]),q?.topic||s.topics[0]),'id="qTopic"'))}${field('問題文・選択肢（任意）',area('text',q?.text,'maxlength="20000" placeholder="問題文を入力。写真のみでも登録可能です。"'),true)}${field('問題の写真（任意・1枚）',`<input type="file" id="qImage" accept="image/png,image/jpeg,image/webp"><div id="imagePreview">${q?.image?`<img class="photo" src="${esc(q.image)}" alt="登録済みの問題画像"><label class="check"><input type="checkbox" name="removeImage">画像を削除する</label>`:''}</div><p class="footnote">画像は縮小して端末内に保存されます。細かい文字は元画像も保管してください。</p>`,true)}${field('自分の解答',input('answer',q?.answer,'maxlength="5000"'))}${field('正解（解答集で確認）',input('correct',q?.correct,'maxlength="5000"'))}${field('登録形式',sel('kind',opts([['question','個別問題'],['unit','まとめ範囲']],q?.unit?'unit':'question')))}${field('予定時間（分・0は自動）',input('minutes',q?.minutes||0,'type="number" min="0" max="240"'))}${field('現在の理解度',sel('grade',opts(Object.entries(GRADES),q?.grade||'new')))}${field('間違えた原因',sel('cause',opts([['','未選択'],...s.causes.map(x=>[x,x])],q?.cause||''),'id="qCause"'))}${field('解説・次回の注意点',area('note',q?.note,'maxlength="20000" placeholder="根拠や間違いの理由を自分の言葉で残す"'),true)}</div><div class="actions"><button type="submit" class="primary">問題を保存</button></div></form>`)}
+function schedule(q,grade,cause){q.grade=grade;q.cause=cause;if(grade==='new'){q.streak=0;q.due=today();return}q.reviews.push({date:today(),grade,cause});if(grade==='good'){q.streak=(q.streak||0)+1;q.due=addDay(today(),[3,7,14,21][Math.min(3,q.streak-1)])}else{q.streak=0;q.due=addDay(today(),grade==='slow'?2:1)}}
+function review(q){modal('問題の解き直し',`<div class="row">${tag(subj(q.subject).name)}${tag(q.topic)}${tag(bookName(q))}</div><h3 style="margin:12px 0">${esc(q.ref)}</h3>${q.text?`<div class="panel pre">${esc(q.text)}</div>`:empty('登録した教材を開いて、まず自力で解く・覚える・説明する練習をしてください。')}${q.image?`<img class="photo" src="${esc(q.image)}" alt="登録した問題">`:''}<div class="actions">${button('正解・前回メモを表示','reveal',q.id)}${button('ChatGPTに相談','consult',q.id)}</div><div id="solution" class="hidden notice pre">正解：${esc(q.correct||'未登録')}<br>前回の解答：${esc(q.answer||'未登録')}<br>メモ：${esc(q.note||'未登録')}</div><form id="reviewForm" data-id="${q.id}" style="margin-top:15px"><div class="fields">${field('今回の解答',input('answer','','maxlength="5000"'))}${field('判定',sel('grade',opts(Object.entries(GRADES).filter(([k])=>k!=='new'),'wrong')))}${field('苦手原因',sel('cause',opts([['','未選択'],...subj(q.subject).causes.map(x=>[x,x])],q.cause)))}${field('今回の復習メモ（追記）',area('note','','maxlength="5000"'),true)}</div><div class="actions"><button class="primary" type="submit">復習結果を記録</button></div></form><p class="footnote">不正解・根拠不明：翌日／時間超過：2日後／説明できる：3・7・14・21日後（連続成功回数による）</p>`)}
+function consult(q){let instructions={japanese:'本文の根拠、設問が求める内容、各選択肢の誤りを一緒に確認してください。',history:'時代・因果関係・史料の根拠を確認し、誤っている記述は正しい形に直してください。',english:'根拠となる英文、言い換え、構文、語彙、時間短縮の方法を確認してください。'};let p=`共通テストの${subj(q.subject).name}を一緒に復習してください。\n教材：${bookName(q)}\n問題：${q.ref}\n分野：${q.topic}\n問題文：${q.text||'（必要に応じて問題の画像を添付します）'}\n自分の解答：${q.answer||'未記入'}\n正解：${q.correct||'未確認'}\n理解度：${GRADES[q.grade]}\n苦手原因：${q.cause||'未分析'}\nメモ：${q.note||'なし'}\n\nまず私に考え方や根拠を質問し、答えを一方的に教えず対話形式で進めてください。${instructions[q.subject]}資料が不足していれば推測せず、必要な画像・問題文を求めてください。最後に復習すべき内容と、次回の学習課題、理解度の評価を提案してください。`;promptModal('一緒に復習する',p,!!q.image)}
+function planConsult(){let a=allocation();let p=`共通テストに向けた今日の学習を一緒に管理してください。\n日付：${today()}、試験日：${state.settings.exam}、使える時間：${state.settings.minutes}分\n`+SUBJECTS.map((s,i)=>{let sc=latestScore(s.id);return `${s.name}：最新得点 ${sc?sc.score+'/'+sc.max:'未記録'}、計画 ${a[i]}分、今日の実績 ${sumLog(today(),s.id)}分\n復習対象：${dueQ(s.id).map(q=>bookName(q)+' '+q.ref+'（'+(q.cause||GRADES[q.grade])+'）').join('、')||'なし'}`}).join('\n')+'\n登録教材：\n'+state.books.map(b=>`${subj(b.subject).name}：${b.name}／${b.range||'範囲未設定'}\n登録範囲：${state.questions.filter(q=>q.book===b.id).map(q=>q.ref+' ['+q.topic+'・'+GRADES[q.grade]+']').join('、')||'なし'}`).join('\n')+'\n分野別状況：\n'+SUBJECTS.map(s=>s.name+'：'+s.topics.map(topic=>{let t=topicData(s.id,topic);return `${topic} 最新正答率 ${pct(t.correct,t.n)} (${t.n}問)、理解度 ${pct(t.good,t.underN)} (${t.underN}件)、分野得点 ${t.manual?t.manual.score+'/'+t.manual.max:'未記録'}`}).join('／')).join('\n')+'\n上記の記録に基づき、優先順位、具体的な教材・問題、時間配分、復習すべき知識を提案してください。必要な情報があれば質問してください。';promptModal('学習計画を相談する',p,false)}
+function promptModal(title,p,photo){modal(title,`<p class="muted">相談文をコピーし、この会話または新しいChatGPTの会話に貼り付けてください。${photo?'問題の写真は別途添付してください。':''}</p><textarea id="promptText" style="min-height:260px" readonly>${esc(p)}</textarea><div class="actions">${button('相談文をコピー','copy','','primary')}<a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" style="padding:9px 12px;border:1px solid var(--line);text-decoration:none">ChatGPTを開く</a></div><p id="copyStatus" role="status" class="muted"></p>`)}
+function logForm(){modal('学習時間を記録',`<form id="logForm"><div class="fields">${field('日付',input('date',today(),'type="date" required'))}${field('科目',sel('subject',subjects('japanese')))}${field('学習時間（分）',input('minutes',30,'type="number" min="1" max="1440" required'))}${field('内容',input('note','','maxlength="3000"'))}</div><div class="actions"><button class="primary" type="submit">記録する</button></div></form>`)}
+function scoreForm(){modal('得点を記録',`<form id="scoreForm"><div class="fields">${field('日付',input('date',today(),'type="date" required'))}${field('科目',sel('subject',subjects('japanese'),'id="scoreSubject"'))}${field('集計範囲',sel('topic',opts([['','科目全体'],...SUBJECTS[0].topics.map(x=>[x,x])],''),'id="scoreTopic"'),true)}${field('得点',input('score','','type="number" min="0" max="110" required'))}${field('満点',input('max',110,'type="number" min="1" max="10000" id="scoreMax" required'))}${field('教材・試験名',input('name','','maxlength="300" placeholder="例：2026年度 本試験"'),true)}</div><div class="actions"><button class="primary" type="submit">記録する</button></div></form>`)}
+function tick(){let e=$('clock');if(!e)return;let sec=state.timer?Math.max(0,Math.floor((Date.now()-state.timer.start)/1000)):0;e.textContent=[Math.floor(sec/3600),Math.floor(sec%3600/60),sec%60].map(x=>String(x).padStart(2,'0')).join(':')}
+function download(){let blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='kyotsu-study-backup-'+today()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+async function compress(file){if(!file)return '';if(!['image/jpeg','image/png','image/webp'].includes(file.type))throw Error('JPEG・PNG・WebP画像を選択してください。');if(file.size>20*1024*1024)throw Error('20MB以下の画像を選択してください。');let url=URL.createObjectURL(file);try{let im=new Image();im.src=url;await im.decode();let scale=Math.min(1,1400/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.max(1,Math.round(im.width*scale));c.height=Math.max(1,Math.round(im.height*scale));let ctx=c.getContext('2d');ctx.fillStyle='white';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(im,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.78)}finally{URL.revokeObjectURL(url)}}
+function goto(p){page=p;$('notice').className='notice';render();window.scrollTo(0,0)}
+document.addEventListener('click',async e=>{let b=e.target.closest('[data-act]');if(!b)return;let a=b.dataset.act,id=b.dataset.id,q=state.questions.find(x=>x.id===id),bk=state.books.find(x=>x.id===id);switch(a){case'nav':goto(id);break;case'due':filter.status='due';filter.subject='all';filter.search='';goto('questions');break;case'close':close();break;case'newbook':bookForm();break;case'editbook':if(bk)bookForm(bk);break;case'delbook':if(bk&&confirm('教材を削除しますか？ 登録問題は教材未指定として残ります。')){state.books=state.books.filter(x=>x.id!==id);state.questions.forEach(x=>{if(x.book===id)x.book=''});change('教材を削除しました。')}break;case'bulk':if(bk)bulkForm(bk);break;case'newq':qForm();break;case'newqbook':qForm(null,bk);break;case'editq':if(q)qForm(q);break;case'delq':if(q&&confirm('この問題と復習履歴を削除しますか？')){state.questions=state.questions.filter(x=>x.id!==id);change('問題を削除しました。')}break;case'review':if(q)review(q);break;case'reveal':$('solution')?.classList.remove('hidden');b.disabled=true;break;case'consult':if(q)consult(q);break;case'planconsult':planConsult();break;case'copy':{let t=$('promptText');try{await navigator.clipboard.writeText(t.value);$('copyStatus').textContent='コピーしました。'}catch{t.focus();t.select();let ok=false;try{ok=document.execCommand('copy')}catch{}$('copyStatus').textContent=ok?'コピーしました。':'コピーできない場合は、選択した文章を手動でコピーしてください。'}break}case'log':logForm();break;case'score':scoreForm();break;case'start':state.timer={subject:$('timerSubject').value,start:Date.now()};change('タイマーを開始しました。');break;case'stop':if(state.timer){let m=Math.max(1,Math.round((Date.now()-state.timer.start)/60000));state.logs.push({id:uid(),subject:state.timer.subject,date:today(),minutes:Math.min(m,1440),note:'タイマー計測'});state.timer=null;change('学習時間を記録しました。')}break;case'cancelTimer':if(confirm('今回の計測を破棄しますか？')){state.timer=null;change('計測を取り消しました。')}break;case'dellog':if(confirm('この学習記録を削除しますか？')){state.logs=state.logs.filter(x=>x.id!==id);change('学習記録を削除しました。')}break;case'delscore':if(confirm('この得点記録を削除しますか？')){state.scores=state.scores.filter(x=>x.id!==id);change('得点記録を削除しました。')}break;case'export':download();break;case'import':$('importfile').click();break;case'reset':if(confirm('全データを消去します。元に戻せません。実行しますか？')){state=fresh();change('全データを消去しました。')}break}});
+document.addEventListener('change',async e=>{let t=e.target;if(t.dataset.check){if(t.checked)state.checks[t.dataset.check]=true;else delete state.checks[t.dataset.check];save();t.closest('label').classList.toggle('done',t.checked)}else if(t.id==='qSubject'){let s=subj(t.value);$('qBook').innerHTML=opts([['','教材未指定'],...state.books.filter(b=>b.subject===s.id).map(b=>[b.id,b.name])],'');$('qTopic').innerHTML=opts(s.topics.map(x=>[x,x]),s.topics[0]);$('qCause').innerHTML=opts([['','未選択'],...s.causes.map(x=>[x,x])],'')}else if(t.id==='scoreSubject'){$('scoreTopic').innerHTML=opts([['','科目全体'],...subj(t.value).topics.map(x=>[x,x])],'');$('scoreMax').value=subj(t.value).max;t.form.elements.score.max=subj(t.value).max}else if(t.id==='scoreMax'){t.form.elements.score.max=t.value}else if(t.id==='filterSubject'){filter.subject=t.value;render()}else if(t.id==='filterStatus'){filter.status=t.value;render()}else if(t.id==='importfile'&&t.files[0]){try{let next=validate(JSON.parse(await t.files[0].text()));if(confirm('現在の記録をバックアップの内容で置き換えますか？')){state=next;change('バックアップを読み込みました。')}}catch(err){notify('読み込み失敗：'+err.message,true)}t.value=''} });
+document.addEventListener('input',e=>{if(e.target.id==='filterSearch'){let t=e.target,v=t.value,p=t.selectionStart;filter.search=v;render();let next=$('filterSearch');next.focus();next.setSelectionRange(p,p)}});
+document.addEventListener('submit',async e=>{let f=e.target;if(!['settingsForm','bookForm','qForm','reviewForm','logForm','scoreForm','bulkForm'].includes(f.id))return;e.preventDefault();let v=Object.fromEntries(new FormData(f)),id=f.dataset.id;try{if(f.id==='settingsForm'){if(!validDate(v.exam))throw Error('試験日を確認してください。');state.settings={minutes:clamp(Math.round(num(v.minutes,360)),15,960),exam:v.exam,goals:Object.fromEntries(SUBJECTS.map(s=>[s.id,clamp(Math.round(num(v['goal_'+s.id],defaults()[s.id])),0,s.max)]))}}else if(f.id==='bookForm'){let old=state.books.find(x=>x.id===id);if(!v.name.trim())throw Error('教材名を入力してください。');let b={id:id||uid(),subject:v.subject,name:v.name.trim(),range:v.range,note:v.note};if(old){if(old.subject!==b.subject)state.questions.forEach(q=>{if(q.book===id)q.book=''});Object.assign(old,b)}else state.books.push(b)}else if(f.id==='bulkForm'){let b=state.books.find(x=>x.id===id);if(!b)throw Error('教材が見つかりません');let refs=[...new Set(v.refs.split(/\r?\n/).map(x=>x.trim()).filter(Boolean))];if(!refs.length||refs.length>300||refs.some(r=>r.length>300))throw Error('1〜300件、1行300文字以内で入力してください。');let unique=refs.filter(r=>!state.questions.some(q=>q.book===id&&q.ref===r));if(!unique.length)throw Error('全て登録済みです。');for(let ref of unique)state.questions.push({id:uid(),subject:b.subject,book:id,ref,topic:v.topic,unit:v.kind==='unit',minutes:clamp(Math.round(num(v.minutes,15)),1,240),text:'',answer:'',correct:'',cause:'',note:'',image:'',grade:'new',due:today(),streak:0,reviews:[]});}else if(f.id==='qForm'){if(!v.ref.trim())throw Error('問題番号を入力してください。');let old=state.questions.find(x=>x.id===id),image=v.removeImage?'':old?.image||'';let file=$('qImage').files[0];if(file){let submit=f.querySelector('[type=submit]');submit.disabled=true;try{image=await compress(file)}finally{submit.disabled=false}}let q={id:id||uid(),subject:v.subject,book:v.book,ref:v.ref.trim(),topic:v.topic,unit:v.kind==='unit',minutes:clamp(Math.round(num(v.minutes,0)),0,240),text:v.text,answer:v.answer,correct:v.correct,cause:v.cause,note:v.note,image,grade:old?.grade||'new',due:old?.due||today(),streak:old?.streak||0,reviews:old?.reviews||[]};if(!old||old.grade!==v.grade)schedule(q,v.grade,v.cause);if(old)Object.assign(old,q);else state.questions.push(q);filter.status='all';filter.subject='all';filter.search='';page='questions'}else if(f.id==='reviewForm'){let q=state.questions.find(x=>x.id===id);if(!q)throw Error('問題が見つかりません。');q.answer=v.answer;if(v.note.trim())q.note=[q.note,`[${today()}] ${v.note.trim()}`].filter(Boolean).join('\n');schedule(q,v.grade,v.cause)}else if(f.id==='logForm'){state.logs.push({id:uid(),subject:v.subject,date:v.date,minutes:Number(v.minutes),note:v.note})}else if(f.id==='scoreForm'){if(Number(v.score)>Number(v.max))throw Error('得点が満点を超えています。');state.scores.push({id:uid(),subject:v.subject,date:v.date,score:Number(v.score),max:Number(v.max),topic:v.topic||'',name:v.name})}close();change('保存しました。')}catch(err){let m=f.querySelector('.formerror');if(!m){m=document.createElement('p');m.className='formerror notice error';f.append(m)}m.textContent=err.message}});
+const SEED_KEYS=[
+  {
+    "id": "2025-main-japanese",
+    "year": 2025,
+    "kind": "main",
+    "subject": "japanese",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005149.pdf&n=R7_%E3%80%90%E5%9B%BD%E8%AA%9E%E3%80%91%E6%9C%AC%E8%A9%A6%E9%A8%93%E3%81%AE%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          9
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          10
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          11
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          12
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 5,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 5,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          21
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          22
+        ],
+        "variants": [
+          [
+            5
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2026-main-japanese",
+    "year": 2026,
+    "kind": "main",
+    "subject": "japanese",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=2137&f=abm00006035.pdf&n=R8_%E3%80%90%E5%9B%BD%E8%AA%9E%E3%80%91%E7%99%BA%E8%A1%A8%E7%94%A8%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          9
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          10
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          11
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          12
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 5,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          20,
+          21
+        ],
+        "variants": [
+          [
+            1,
+            6
+          ]
+        ],
+        "points": 6,
+        "mode": "partial"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          22
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 5,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2025-sub-japanese",
+    "year": 2025,
+    "kind": "sub",
+    "subject": "japanese",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=741&f=abm00005223.pdf&n=R7%E8%BF%BD%E5%86%8D_%E3%80%90%E5%9B%BD%E8%AA%9E%E3%80%91%E7%99%BA%E8%A1%A8%E7%94%A8%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          9
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          10
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          11
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          12
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 5,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          21
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          22
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          23,
+          24
+        ],
+        "variants": [
+          [
+            2,
+            4
+          ]
+        ],
+        "points": 8,
+        "mode": "partial"
+      }
+    ]
+  },
+  {
+    "id": "2026-sub-japanese",
+    "year": 2026,
+    "kind": "sub",
+    "subject": "japanese",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=2138&f=abm00006068.pdf&n=R8_%E8%BF%BD%E3%83%BB%E5%86%8D%E8%A9%A6%E9%A8%93%E3%80%90%E5%9B%BD%E8%AA%9E%E3%80%91%E7%99%BA%E8%A1%A8%E7%94%A8%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          9
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 7,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          10
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "評論",
+        "slots": [
+          11
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          12
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 5,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 6,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "小説",
+        "slots": [
+          19,
+          20
+        ],
+        "variants": [
+          [
+            1,
+            3
+          ]
+        ],
+        "points": 10,
+        "mode": "partial"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          21,
+          22
+        ],
+        "variants": [
+          [
+            1,
+            4
+          ]
+        ],
+        "points": 8,
+        "mode": "partial"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          23
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          24
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "実用的文章",
+        "slots": [
+          25
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2025-main-history",
+    "year": 2025,
+    "kind": "main",
+    "subject": "history",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005136.pdf&n=R7_%E3%80%90%E6%AD%B4%E5%8F%B2%E7%B7%8F%E5%90%88%EF%BC%8C%E6%97%A5%E6%9C%AC%E5%8F%B2%E6%8E%A2%E7%A9%B6%E3%80%91%E6%9C%AC%E8%A9%A6%E9%A8%93%E3%81%AE%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            5
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          9
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          10
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          11
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          12
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          21
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          22
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          23
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          24
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          25
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          26
+        ],
+        "variants": [
+          [
+            6
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          27
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          28
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          29
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          30
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          31
+        ],
+        "variants": [
+          [
+            6
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          32
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          33
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2025-sub-history",
+    "year": 2025,
+    "kind": "sub",
+    "subject": "history",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=741&f=abm00005219.pdf&n=R7%E8%BF%BD%E5%86%8D_%E3%80%90%E6%AD%B4%E5%8F%B2%E7%B7%8F%E5%90%88%EF%BC%8C%E6%97%A5%E6%9C%AC%E5%8F%B2%E6%8E%A2%E7%A9%B6%E3%80%91%E7%99%BA%E8%A1%A8%E7%94%A8%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          9
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          10
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          11
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          12
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          21
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          22
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          23
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          24
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          25
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          26
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          27
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          28
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          29
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          30
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          31
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          32
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          33
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2026-sub-history",
+    "year": 2026,
+    "kind": "sub",
+    "subject": "history",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=2138&f=abm00006069.pdf&n=R8_%E8%BF%BD%E3%83%BB%E5%86%8D%E8%A9%A6%E9%A8%93%E3%80%90%E6%AD%B4%E5%8F%B2%E7%B7%8F%E5%90%88%EF%BC%8C%E6%97%A5%E6%9C%AC%E5%8F%B2%E6%8E%A2%E7%A9%B6%E3%80%91%E7%99%BA%E8%A1%A8%E7%94%A8%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          9
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          10
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          11
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          12
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          21
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          22
+        ],
+        "variants": [
+          [
+            6
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          23
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          24
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          25
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          26
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          27
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          28
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          29
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          30
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          31
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          32
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          33
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2026-main-history",
+    "year": 2026,
+    "kind": "main",
+    "subject": "history",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=2137&f=abm00006032.pdf&n=R8_%E3%80%90%E6%AD%B4%E5%8F%B2%E7%B7%8F%E5%90%88%EF%BC%8C%E6%97%A5%E6%9C%AC%E5%8F%B2%E6%8E%A2%E7%A9%B6%E3%80%91%E7%99%BA%E8%A1%A8%E7%94%A8%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            5
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "歴史総合",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          9
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          10
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          11
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          12
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "テーマ史",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          16,
+          17
+        ],
+        "variants": [
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "原始・古代",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          21
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          22
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          23
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "中世",
+        "slots": [
+          24
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          25
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          26
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          27
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          28
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "近世",
+        "slots": [
+          29
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          30
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          31
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          32
+        ],
+        "variants": [
+          [
+            5
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          33
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "近現代",
+        "slots": [
+          34
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2025-main-english",
+    "year": 2025,
+    "kind": "main",
+    "subject": "english",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005150.pdf&n=R7_%E3%80%90%E8%8B%B1%E8%AA%9E%EF%BC%88%E3%83%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%EF%BC%89%E3%80%91%E6%9C%AC%E8%A9%A6%E9%A8%93%E3%81%AE%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "variants": [
+          [
+            5,
+            4,
+            3,
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            6
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          21
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          22
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          23
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          24,
+          25,
+          26,
+          27
+        ],
+        "variants": [
+          [
+            5,
+            4,
+            2,
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          28
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          29
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          30,
+          31
+        ],
+        "variants": [
+          [
+            3,
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "unordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          32
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          33
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          34,
+          35
+        ],
+        "variants": [
+          [
+            1,
+            4
+          ]
+        ],
+        "points": 4,
+        "mode": "unordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          36
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          37
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          38
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          39
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          40,
+          41,
+          42
+        ],
+        "variants": [
+          [
+            3,
+            4,
+            2
+          ],
+          [
+            4,
+            3,
+            2
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          43
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          44
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2026-main-english",
+    "year": 2026,
+    "kind": "main",
+    "subject": "english",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=2137&f=abm00006039.pdf&n=R8_%E3%80%90%E8%8B%B1%E8%AA%9E%EF%BC%88%E3%83%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%EF%BC%89%E3%80%91%E7%99%BA%E8%A1%A8%E7%94%A8%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "variants": [
+          [
+            2,
+            3,
+            5,
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            5
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          21
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          22,
+          23
+        ],
+        "variants": [
+          [
+            3,
+            5
+          ]
+        ],
+        "points": 4,
+        "mode": "partial"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          24,
+          25
+        ],
+        "variants": [
+          [
+            1,
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "unordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          26,
+          27,
+          28,
+          29
+        ],
+        "variants": [
+          [
+            3,
+            4,
+            1,
+            5
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          30
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          31
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          32
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          33,
+          34
+        ],
+        "variants": [
+          [
+            1,
+            4
+          ]
+        ],
+        "points": 4,
+        "mode": "unordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          35
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          36
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          37
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          38
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          39
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          40,
+          41,
+          42
+        ],
+        "variants": [
+          [
+            3,
+            5,
+            1
+          ],
+          [
+            5,
+            3,
+            1
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          43
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          44
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2025-sub-english",
+    "year": 2025,
+    "kind": "sub",
+    "subject": "english",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=741&f=abm00005235.pdf&n=R7%E8%BF%BD%E5%86%8D_%20%E3%80%90%E8%8B%B1%E8%AA%9E%EF%BC%88%E3%83%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%EF%BC%89%E3%80%91%E7%99%BA%E8%A1%A8%E7%94%A8%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "variants": [
+          [
+            5,
+            3,
+            1,
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          13
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          18
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          19
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            5
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          21,
+          22
+        ],
+        "variants": [
+          [
+            1,
+            4
+          ]
+        ],
+        "points": 4,
+        "mode": "partial"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          23
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          24
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "variants": [
+          [
+            1,
+            4,
+            2,
+            5
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          29,
+          30
+        ],
+        "variants": [
+          [
+            5,
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          31
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          32
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          33
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          34
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          35
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          36,
+          37
+        ],
+        "variants": [
+          [
+            3,
+            4
+          ]
+        ],
+        "points": 4,
+        "mode": "unordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          38
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          39
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          40,
+          41,
+          42
+        ],
+        "variants": [
+          [
+            1,
+            4,
+            3
+          ],
+          [
+            4,
+            1,
+            3
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          43
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          44
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      }
+    ]
+  },
+  {
+    "id": "2026-sub-english",
+    "year": 2026,
+    "kind": "sub",
+    "subject": "english",
+    "source": "https://www.dnc.ac.jp/albums/abm.php?d=2138&f=abm00006083.pdf&n=R8_%E8%BF%BD%E3%83%BB%E5%86%8D%E8%A9%A6%E9%A8%93%E3%80%90%E8%8B%B1%E8%AA%9E%EF%BC%88%E3%83%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%EF%BC%89%E3%80%91%E7%99%BA%E8%A1%A8%E7%94%A8%E6%AD%A3%E8%A7%A3.pdf",
+    "rows": [
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          1
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          2
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 1,
+        "topic": "第1問",
+        "slots": [
+          3
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 2,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          4
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          5
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          6
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 2,
+        "topic": "第2問",
+        "slots": [
+          7
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          8
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          9
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 3,
+        "topic": "第3問",
+        "slots": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "variants": [
+          [
+            1,
+            5,
+            4,
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          14
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          15
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          16
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 4,
+        "topic": "第4問",
+        "slots": [
+          17
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          18,
+          19
+        ],
+        "variants": [
+          [
+            1,
+            5
+          ]
+        ],
+        "points": 4,
+        "mode": "partial"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          20
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          21
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          22
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 5,
+        "topic": "第5問",
+        "slots": [
+          23
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          24
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          25,
+          26,
+          27,
+          28
+        ],
+        "variants": [
+          [
+            5,
+            2,
+            1,
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          29,
+          30
+        ],
+        "variants": [
+          [
+            1,
+            5
+          ]
+        ],
+        "points": 3,
+        "mode": "unordered"
+      },
+      {
+        "block": 6,
+        "topic": "第6問",
+        "slots": [
+          31
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          32
+        ],
+        "variants": [
+          [
+            4
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          33
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          34,
+          35
+        ],
+        "variants": [
+          [
+            3,
+            4
+          ]
+        ],
+        "points": 4,
+        "mode": "unordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          36
+        ],
+        "variants": [
+          [
+            6
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 7,
+        "topic": "第7問",
+        "slots": [
+          37
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          38
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          39
+        ],
+        "variants": [
+          [
+            1
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          40,
+          41,
+          42
+        ],
+        "variants": [
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            4,
+            1,
+            2
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          43
+        ],
+        "variants": [
+          [
+            2
+          ]
+        ],
+        "points": 3,
+        "mode": "ordered"
+      },
+      {
+        "block": 8,
+        "topic": "第8問",
+        "slots": [
+          44
+        ],
+        "variants": [
+          [
+            3
+          ]
+        ],
+        "points": 4,
+        "mode": "ordered"
+      }
+    ]
+  }
+];
+let examKeys=SEED_KEYS.slice(), examDraft=null, catalog=[];
+function defaults(){return {japanese:88,history:80,english:80}}
+function keyValid(k){if(!k||typeof k.id!=='string'||!/^[-\w]+$/.test(k.id)||!SUBJECTS.some(s=>s.id===k.subject)||!Number.isInteger(k.year)||!['main','sub','other'].includes(k.kind)||!Array.isArray(k.rows)||!k.rows.length||k.rows.length>150)throw Error('正答データの形式が不正です');let slots=[],total=0;for(let r of k.rows){if(!Number.isInteger(r.block)||r.block<1||r.block>20||!subj(k.subject).topics.includes(r.topic)||!Array.isArray(r.slots)||!r.slots.length||!r.slots.every(n=>Number.isInteger(n)&&n>0&&n<=300)||!Array.isArray(r.variants)||!r.variants.length||!r.variants.every(v=>Array.isArray(v)&&v.length===r.slots.length&&v.every(n=>Number.isInteger(n)&&n>=0&&n<=9))||!['ordered','unordered','partial'].includes(r.mode)||!Number.isInteger(r.points)||r.points<=0||(r.mode==='partial'&&r.points%r.slots.length))throw Error('正答データの設問形式が不正です');slots.push(...r.slots);total+=r.points}if(new Set(slots).size!==slots.length||total!==subj(k.subject).max)throw Error('解答番号の重複または満点の不一致');return k}
+function validExtras(s,x){s.settings.goals=Object.fromEntries(SUBJECTS.map(t=>[t.id,clamp(Math.round(num(x.settings?.goals?.[t.id],defaults()[t.id])),0,t.max)]));s.examRuns=Array.isArray(x.examRuns)?x.examRuns.filter(r=>r&&typeof r.id==='string'&&typeof r.keyId==='string'&&SUBJECTS.some(t=>t.id===r.subject)&&validDate(r.date)&&Number.isFinite(r.score)&&r.score>=0&&r.score<=subj(r.subject).max&&Array.isArray(r.blocks)).slice(-500):[];s.customKeys=[];if(Array.isArray(x.customKeys))for(let k of x.customKeys){try{s.customKeys.push(keyValid(k))}catch{}}return s}
+function allKeys(){return [...examKeys,...(state.customKeys||[]).filter(k=>!examKeys.some(x=>x.id===k.id))]}
+function keyLabel(k){return `${k.year}年度 ${k.kind==='main'?'本試験':k.kind==='sub'?'追・再試験':'追加試験'} ／ ${subj(k.subject).name}`}
+function safeUrl(u){try{let x=new URL(u);return x.protocol==='https:'?x.href:''}catch{return ''}}
+function evalRow(r,a){let actual=r.slots.map(n=>Number(a[n]||0)),matches=(v,w)=>v.every((n,i)=>n===w[i]);if(r.mode==='ordered')return r.variants.some(v=>matches(v,actual))?r.points:0;if(r.mode==='unordered')return r.variants.some(v=>matches([...v].sort(),[...actual].sort()))?r.points:0;return Math.max(...r.variants.map(v=>{let remaining=[...v],n=0;for(let x of actual){let i=remaining.indexOf(x);if(x&&i>=0){n++;remaining.splice(i,1)}}return n*r.points/r.slots.length}))}
+function gradeExam(k,answers){return k.rows.map(r=>({...r,earned:evalRow(r,answers)}))}
+function nextExam(s){let done=new Set((state.examRuns||[]).map(r=>r.keyId));return allKeys().filter(k=>k.subject===s&&!done.has(k.id)).sort((a,b)=>a.year-b.year||(a.kind==='sub'?0:1)-(b.kind==='sub'?0:1))[0]}
+function examOverview(){return `<div class="panel"><div class="panelhead"><h2>目標点と次回の過去問</h2>${button('過去問を採点する','nav','exams','primary')}</div><div class="grid">${SUBJECTS.map(s=>{let l=latestScore(s.id),goal=state.settings.goals?.[s.id]??defaults()[s.id],k=nextExam(s.id);return `<div class="metric"><h3>${s.name}</h3><div class="score">${l?Math.round(l.score/l.max*s.max):'—'} / ${goal}点</div><small>現在の換算点 / 目標点</small><p>目標まで ${l?Math.max(0,goal-Math.round(l.score/l.max*s.max))+'点':'未計測'}</p><p class="muted">次回候補：${k?esc(keyLabel(k)):'登録済み試験は演習済み'}</p></div>`}).join('')}</div><p class="muted">次回候補は未演習の旧年度を優先します。日時は自分で決めてください。</p></div>`}
+function formats(id){return ({japanese:['漢字・語彙','傍線部・理由','主張・論理構造','心情・表現','複数資料・実用文'],history:['正誤判定','年代整序','史料読解','グラフ・統計','用語・空欄','文化・地図'],english:['情報検索・条件照合','内容一致','順序整序','言い換え','推敲・論理','複数資料・意見比較']})[id]}
+function examAnalysis(){let runs=state.examRuns||[];return `<div class="panel"><h2>過去問横断の弱点分析</h2><p class="muted">問題形式は採点後に指定したものだけを集計します。時間・原因が未入力のものは該当集計に含めません。</p>${SUBJECTS.map(s=>{let r=runs.filter(x=>x.subject===s.id).sort((a,b)=>a.date.localeCompare(b.date)),f={},ca={},times={};for(let x of r){for(let [i,v] of (x.result||[]).entries()){let m=x.meta?.[i]||{},label=m.format;if(label&&formats(s.id).includes(label)){let t=f[label]??={earned:0,max:0,n:0};t.earned+=Number(v.earned)||0;t.max+=Number(v.points)||0;t.n++}if(m.cause&&v.earned<v.points)ca[m.cause]=(ca[m.cause]||0)+(v.points-v.earned)}for(let b of x.blocks||[]){if(b.minutes>0){let t=times[b.block]??={sum:0,n:0};t.sum+=Number(b.minutes);t.n++}}}let latest=r.at(-1),prev=r.at(-2);return `<div class="item"><h3>${s.name}</h3><p>直近の得点変化：${latest&&prev?(latest.score-prev.score>=0?'+':'')+(latest.score-prev.score)+'点（異なる試験の比較は参考値）':'比較用の記録なし'}</p><p>失点原因別の累積失点：${Object.entries(ca).sort((a,b)=>b[1]-a[1]).map(([k,v])=>esc(k)+' '+v+'点').join(' ／ ')||'未記録'}</p><p>大問別平均解答時間：${Object.entries(times).map(([k,v])=>'第'+esc(k)+'問 '+(v.sum/v.n).toFixed(1)+'分').join(' ／ ')||'未記録'}</p>${Object.entries(f).length?`<div class="tablewrap"><table><thead><tr><th>問題形式</th><th>得点率</th><th>対象設問数</th></tr></thead><tbody>${Object.entries(f).sort((a,b)=>a[1].earned/a[1].max-b[1].earned/b[1].max).map(([k,v])=>`<tr><td>${esc(k)}</td><td>${pct(v.earned,v.max)}</td><td>${v.n}</td></tr>`).join('')}</tbody></table></div>`:empty('問題形式の分類は未記録です。')}</div>`}).join('')}</div>`}
+function renderExams(){let list=allKeys().sort((a,b)=>b.year-a.year||a.kind.localeCompare(b.kind)||a.subject.localeCompare(b.subject)),runs=state.examRuns||[];return `<div class="panel"><div class="panelhead"><h2>過去問・自動採点</h2>${button('正答データを追加','examImport')}</div><p class="muted">2025・2026年度の本試験・追再試験は公式正答表を登録済み。国語は第1〜3問のみ。マーク番号を入力すると、配点・組合せ・部分点を考慮して採点します。</p><div class="fields" style="margin-top:12px">${field('試験を選択',sel('examKey',opts(list.map(k=>[k.id,keyLabel(k)]),examDraft?.key?.id),'id="examKey"'))}</div><div class="actions">${button('解答入力を開始','examStart','','primary')}${button('公式の正答表を確認','examSource')}</div><p><a href="https://www.dnc.ac.jp/kyotsu/kakomondai/" target="_blank" rel="noopener">大学入試センター 過去問・正答一覧</a></p>${catalog.length?`<details><summary>自動取得した公式正答掲載ページ（${catalog.length}件）</summary>${catalog.map(c=>`<p><a href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener">${esc(c.label)}</a></p>`).join('')}</details>`:''}<p class="footnote">追加年度は正答表の確認・JSON登録が必要です。公開サイトの更新チェックだけでは採点データを変更しません。</p></div>${examDraft?renderExamDraft():''}<div class="panel"><h2>過去問の成績推移</h2>${SUBJECTS.map(s=>{let a=runs.filter(r=>r.subject===s.id).sort((a,b)=>a.date.localeCompare(b.date));return `<div class="item"><h3>${s.name}</h3>${a.length?a.map(r=>`<div class="item"><div class="row spread"><span>${esc(r.date)} ／ ${esc(r.name||r.keyId)}</span><strong>${r.score}/${s.max}点</strong></div><div class="bar"><div style="width:${clamp(r.score/s.max*100,0,100)}%"></div></div><p class="muted">${r.blocks.map(b=>`第${esc(b.block)}問 ${esc(b.score)}/${esc(b.max)}点${b.minutes?'・'+esc(b.minutes)+'分':''}`).join(' ／ ')}</p>${button('採点詳細','examDetail',r.id)}</div>`).join(''):empty('まだ過去問の採点記録がありません。')}</div>`}).join('')}</div>${examAnalysis()}`}
+function renderExamDraft(){let {key:k,answers:a,result,minutes,meta}=examDraft;let blocks=[...new Set(k.rows.map(r=>r.block))];let score=result?result.reduce((s,r)=>s+r.earned,0):null;return `<div class="panel"><div class="panelhead"><h2>${esc(keyLabel(k))}</h2>${button('入力を破棄','examCancel','','danger')}</div>${result?`<div class="metric"><label>採点結果（未保存）</label><div class="big">${score}<small> / ${subj(k.subject).max}点</small></div><p>正解した問題も理解度を確認してください。理解度が未確認の場合は根拠未確認として復習対象にします。空欄・未回答は0点です。分野の初期値は大問の目安です。必要に応じて修正してください。</p></div>`:`<p>解答番号ごとに数字を入力します。空欄は未回答。正答は採点後に表示します。</p><div class="fields">${field('解答を一括入力（空白・カンマ区切り、未回答は0）',area('bulkMarks','','id="bulkMarks" placeholder="1 2 3 4 0 ..."'),true)}</div>${button('一括入力を反映','examBulk')}`} ${blocks.map(b=>`<div class="item"><div class="row spread"><h3>第${b}問</h3>${result?`<strong>${result.filter(r=>r.block===b).reduce((s,r)=>s+r.earned,0)}/${k.rows.filter(r=>r.block===b).reduce((s,r)=>s+r.points,0)}点</strong>`:''}</div><div class="row" style="margin:8px 0"><span>解答時間（分・任意）</span><input aria-label="第${b}問の時間" type="number" min="0" max="180" data-exam-time="${b}" value="${esc(minutes[b]||'')}" style="max-width:100px"></div>${k.rows.map((r,i)=>r.block!==b?'':`<div class="examrow"><div><strong>解答番号 ${r.slots.join('・')}</strong><small> ／ ${r.points}点</small></div>${result?`<div>${result[i].earned}/${r.points}点 ／ 解答 ${r.slots.map(n=>a[n]||'空欄').join('・')} ／ 正答 ${r.variants.map(v=>v.join('・')).join(' または ')}${r.mode!=='ordered'?'（順不同）':''}</div><div class="fields">${field('理解度',`<select data-exam-grade="${i}">${opts(result[i].earned===r.points?[['unknown','未確認'],['guess','根拠不明'],['slow','時間超過'],['good','説明できる']]:[['wrong','不正解・部分点']],meta[i]?.grade||(result[i].earned===r.points?'unknown':'wrong'))}</select>`)}${field('失点・苦手原因',`<select data-exam-cause="${i}">${opts([['','未選択'],...subj(k.subject).causes.map(c=>[c,c])],meta[i]?.cause||'')}</select>`)}${field('問題形式（任意）',`<select data-exam-format="${i}">${opts([['','未分類'],...formats(k.subject).map(c=>[c,c])],meta[i]?.format||'')}</select>`)}${field('分野',`<select data-exam-topic="${i}">${opts(subj(k.subject).topics.map(c=>[c,c]),meta[i]?.topic||r.topic)}</select>`)}</div>`:`<div class="marks">${r.slots.map(n=>`<label>${n}<select aria-label="解答番号${n}" data-exam-mark="${n}">${opts([['','空欄'],...Array.from({length:10},(_,i)=>[String(i),String(i)])],String(a[n]??''))}</select></label>`).join('')}</div>`}</div>`).join('')}</div>`).join('')}<div class="actions">${result?button('解答を修正','examEdit')+button('成績を保存・学習計画を更新','examSave','','primary'):button('採点する','examGrade','','primary')}</div></div>`}
+function saveExam(){let {key:k,result,answers,minutes,meta}=examDraft;if(!result)return;let name=keyLabel(k),date=today(),id=uid(),blocks=[],topicTotals={},book=state.books.find(b=>b.subject===k.subject&&b.name===name);if(!book){book={id:uid(),subject:k.subject,name,range:'公式過去問',note:k.source||''};state.books.push(book)}for(let [i,r] of result.entries()){let b=blocks.find(x=>x.block===r.block);if(!b){b={block:r.block,score:0,max:0,minutes:Number(minutes[r.block])||0};blocks.push(b)}b.score+=r.earned;b.max+=r.points;let t=meta[i]?.topic||r.topic;let tt=topicTotals[t]||(topicTotals[t]={score:0,max:0});tt.score+=r.earned;tt.max+=r.points;let ref=`第${r.block}問 解答番号 ${r.slots.join('・')}`,q=state.questions.find(q=>q.book===book.id&&q.ref===ref),g=r.earned<r.points?'wrong':meta[i]?.grade||'unknown';if(!q){q={id:uid(),subject:k.subject,book:book.id,ref,topic:t,unit:false,minutes:3,text:'',answer:'',correct:'',cause:'',note:'',grade:'new',due:date,streak:0,reviews:[],image:''};state.questions.push(q)}q.topic=t;q.answer=r.slots.map(n=>answers[n]||'空欄').join('・');q.correct=r.variants.map(v=>v.join('・')).join(' または ');q.note=`公式正答表: ${k.source||'手動登録'}\n${r.earned}/${r.points}点${r.mode!=='ordered'?'（順不同）':''}`;schedule(q,g==='unknown'?'guess':g,meta[i]?.cause||'');}
+let score=result.reduce((s,r)=>s+r.earned,0);state.scores.push({id:uid(),subject:k.subject,date,score,max:subj(k.subject).max,topic:'',name});for(let [topic,t] of Object.entries(topicTotals))state.scores.push({id:uid(),subject:k.subject,date,score:t.score,max:t.max,topic,name});let elapsed=blocks.reduce((s,b)=>s+b.minutes,0);if(elapsed)state.logs.push({id:uid(),subject:k.subject,date,minutes:elapsed,note:name});(state.examRuns??=[]).push({id,keyId:k.id,subject:k.subject,date,name,score,blocks,answers:{...answers},result,meta});examDraft=null;page='today';change('採点結果を保存し、復習リストと学習計画を更新しました。');window.scrollTo(0,0)}
+function examDetail(id){let r=(state.examRuns||[]).find(x=>x.id===id);if(!r)return;modal('採点詳細',`<h3>${esc(r.name||r.keyId)}　${r.score}/${subj(r.subject).max}点</h3>${(r.result||[]).map(x=>`<div class="item">第${esc(x.block)}問 ／ 解答番号 ${esc(x.slots.join('・'))}　${esc(x.earned)}/${esc(x.points)}点<br><small>自分：${esc(x.slots.map(n=>r.answers?.[n]||'空欄').join('・'))} ／ 正答：${esc(x.variants.map(v=>v.join('・')).join(' または '))}</small></div>`).join('')}`)}
+function importExamModal(){modal('正答データを追加',`<p>未収録の試験は公式PDFや解答集の写真をChatGPTに添付して、下記の形式のJSONに変換するよう依頼してください。追加データは端末内のみ保存されます。</p><div class="actions">${button('変換用の相談文','examPrompt')}</div><label>正答データ（JSON、1試験または配列）</label><textarea id="examJson" rows="8" placeholder="{...}"></textarea><div class="actions">${button('確認して登録','examImportSave','','primary')}</div><p class="muted">満点・番号重複などを検査しますが、正答そのものは公式表と照合してください。</p>`)}
+function examPrompt(){promptModal('正答表の変換依頼',`添付の公式正答表を採点用JSONに変換してください。正答・配点を推測せず、複数マークや順不同、完全正解、部分点、条件付き正答も反映し、公式の配点を検証してください。国語は現代文のみ110点。歴史・英語は100点。出力はJSONのみ。形式例（架空の1設問）：{"id":"2027-main-english","year":2027,"kind":"main","subject":"english","source":"公式PDFのURL","rows":[{"block":1,"topic":"第1問","slots":[1,2],"variants":[[1,3]],"points":4,"mode":"partial"}]}。mode: orderedは順序固定で完全一致、unorderedは順不同で全正解のみ、partialは順不同で各マーク均等配点。混合・条件付きはorderedのvariantsに許容される全並びを列挙。subjectとtopicの許容値：${JSON.stringify(SUBJECTS.map(s=>({subject:s.id,topics:s.topics})))}`)}
+document.addEventListener('change',e=>{let t=e.target;if(!examDraft)return;let d=t.dataset;if(d.examMark!==undefined)examDraft.answers[d.examMark]=t.value;else if(d.examTime!==undefined)examDraft.minutes[d.examTime]=clamp(num(t.value),0,180);else for(let [attr,key] of [['examGrade','grade'],['examCause','cause'],['examTopic','topic'],['examFormat','format']])if(d[attr]!==undefined)(examDraft.meta[d[attr]]??={})[key]=t.value});
+document.addEventListener('click',e=>{let b=e.target.closest('[data-act]');if(!b||!b.dataset.act.startsWith('exam'))return;try{switch(b.dataset.act){case'examStart':{let k=allKeys().find(x=>x.id===$('examKey').value);if(!k)return;if(examDraft&&!confirm('現在の未保存の入力を破棄しますか？'))return;examDraft={key:k,answers:{},minutes:{},meta:{},result:null};render();break}case'examSource':{let k=allKeys().find(x=>x.id===$('examKey').value);let u=safeUrl(k?.source);if(u)window.open(u,'_blank','noopener');else notify('公式URLは登録されていません。',true);break}case'examCancel':if(confirm('未保存の入力を破棄しますか？')){examDraft=null;render()}break;case'examBulk':{let a=$('bulkMarks').value.normalize('NFKC').trim().split(/[\s,、]+/);let slots=examDraft.key.rows.flatMap(r=>r.slots);if(a.length!==slots.length||a.some(x=>!/^\d$/.test(x)))throw Error(`解答番号 ${slots.length}個を0〜9で入力してください。`);slots.forEach((n,i)=>examDraft.answers[n]=a[i]);render();break}case'examGrade':if(examDraft.key.rows.some(r=>r.slots.some(n=>!examDraft.answers[n]||examDraft.answers[n]==='0'))&&!confirm('未回答があります。0点として採点しますか？'))return;examDraft.result=gradeExam(examDraft.key,examDraft.answers);render();break;case'examEdit':examDraft.result=null;render();break;case'examSave':saveExam();break;case'examDetail':examDetail(b.dataset.id);break;case'examImport':importExamModal();break;case'examPrompt':examPrompt();break;case'examImportSave':{let a=JSON.parse($('examJson').value);a=Array.isArray(a)?a:[a];a.forEach(keyValid);let ids=new Set(allKeys().map(k=>k.id));for(let k of a){if(ids.has(k.id))throw Error('登録済みIDまたは重複ID：'+k.id);ids.add(k.id)}if(confirm('公式正答表と照合しましたか？')){(state.customKeys??=[]).push(...a);close();change('正答データを登録しました。')}break}case'examFullscreen':if(document.fullscreenElement)document.exitFullscreen?.();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(()=>notify('ブラウザの全画面機能を使用してください。',true));else notify('ブラウザの全画面機能を使用してください。',true);break}}catch(err){notify(err.message,true);if($('modal').open){let el=$('modalbody').querySelector('.formerror');if(!el){el=document.createElement('p');el.className='formerror notice error';$('modalbody').append(el)}el.textContent=err.message}}});
+async function loadRemote(){try{let r=await fetch('./keys.json',{cache:'no-cache'});if(r.ok){let k=await r.json();k.forEach(keyValid);examKeys=k}}catch{}try{let r=await fetch('./catalog.json',{cache:'no-cache'});if(r.ok){let a=await r.json();catalog=Array.isArray(a)?a.filter(c=>c&&safeUrl(c.url)):[]}}catch{}if(page==='exams'&&!examDraft)render()}
+
+render();loadRemote();if(!storageOK)notify('端末内の記録を読み込めませんでした。バックアップがある場合は設定から読み込んでください。',true);setInterval(tick,500);setInterval(()=>{if($('date').textContent!==today().replaceAll('-',' / ')+' JST'&&!$('modal').open)render()},60000);
+</script></body></html>
